@@ -1,6 +1,6 @@
-GCP_PROJECT        ?= fibra-weaving
-GCP_REGION         ?= europe-west1
-GCP_SA             ?= fibra-dev-build@fibra-weaving.iam.gserviceaccount.com
+GCP_PROJECT        ?= general-use-egr
+GCP_REGION         ?= europe-west2
+GCP_SA             ?= fibra-run@general-use-egr.iam.gserviceaccount.com
 CLOUD_RUN_SERVICE  ?= fibra-artisan-weaving
 CLOUD_RUN_IMAGE    ?= $(GCP_REGION)-docker.pkg.dev/$(GCP_PROJECT)/$(CLOUD_RUN_SERVICE)/$(CLOUD_RUN_SERVICE)
 
